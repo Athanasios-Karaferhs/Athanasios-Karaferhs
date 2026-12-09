@@ -1,7 +1,7 @@
 <!-- ═══════════════════ HEADER ═══════════════════ -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff2a6d,50:0d1b2a,100:00f0ff&height=220&section=header&text=ATHANASIOS%20KARAFERHS&fontSize=44&fontColor=ffffff&fontAlignY=36&animation=twinkling&desc=%3E_%20jacked%20into%20the%20mainframe&descSize=18&descAlignY=58" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff2a6d,50:0d1b2a,100:00f0ff&height=220&section=header&text=THANOSS%20KARAFERHS&fontSize=44&fontColor=ffffff&fontAlignY=36&animation=twinkling&desc=%3E_%20jacked%20into%20the%20mainframe&descSize=18&descAlignY=58" width="100%"/>
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=22&duration=2800&pause=700&color=00F0FF&center=true&vCenter=true&width=650&lines=%3E+CS+%26+Telecom+student+%40+DIT%7CUTH;%3E+C%2FC%2B%2B+low-level+tinkerer;%3E+Linux+native+%7C+Ubuntu+%2B+Arch%2FHyprland;%3E+Math+nerd+%E2%88%91+%E2%88%AB+%E2%88%82;%3E+Now+loading%3A+web-dev.exe" alt="Typing SVG" />
@@ -18,7 +18,7 @@
 ## 💫 `> whoami`
 
 ```c
-struct Hacker athanasios = {
+struct TK = {
     .role       = "CS & Telecommunications student @ DIT|UTH",
     .core_langs = { "C", "C++" },
     .now        = "leveling up in web-dev",
@@ -34,7 +34,7 @@ struct Hacker athanasios = {
 
 | 🛰️ Project | 🧬 What it does | 🔧 Stack |
 |:--|:--|:--|
-| **[Chess-gui-cpp](https://github.com/Athanasios-Karaferhs/Chess-gui-cpp)** | Full chess GUI written from scratch, now getting dockerized | `C++` `SFML` `Docker` |
+| **[Chess-gui-cpp](https://github.com/Thanos-Karaferhs/Chess-gui-cpp)** | Full chess GUI written from scratch, now getting dockerized | `C++` `SFML` `Docker` |
 | **CS MemViz** | Visualizes pointers & data structures live: C tracker headers log to CSV, rendered with Dear ImGui | `C` `C++` `ImGui` `DX11` |
 | **Custom Allocator** | My own `malloc` / `free` / `realloc` built on `sbrk` & `mmap` | `C` `Linux` |
 | **[Shelf-It](https://github.com/Koutsourelis/Shelf-It)** | Hackathon team project: AI agent for supermarket shelves (Gen AI Summit) | `AI Agents` `Python` |
