@@ -34,7 +34,7 @@ struct TK = {
 | 🛰️ Project | 🧬 What it does | 🔧 Stack |
 |:--|:--|:--|
 | **[Chess-gui-cpp](https://github.com/Thanos-Karaferhs/Chess-gui-cpp)** | Full chess GUI written from scratch, now getting dockerized | `C++` `SFML` `Docker` |
-| **CS MemViz** | Visualizes pointers & data structures live: C tracker headers log to CSV, rendered with Dear ImGui | `C` `C++` `ImGui` `DX11` |
+| **[CS MemViz[(https://github.com/Thanos-Karaferhs/CS-MemViz)** | Visualizes pointers & data structures live: C tracker headers log to CSV, rendered with Dear ImGui | `C` `C++` `ImGui` `DX11` |
 | **Custom Allocator** | My own `malloc` / `free` / `realloc` built on `sbrk` & `mmap` | `C` `Linux` |
 | **[Shelf-It](https://github.com/Koutsourelis/Shelf-It)** | Hackathon team project: AI agent for supermarket shelves (Gen AI Summit) | `AI Agents` `Python` |
 | **Math Tutor Agent** *(WIP)* | An LLM explains each step, SymPy verifies it, with handwriting input | `Python` `SymPy` `LLM APIs` |
