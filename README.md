@@ -20,11 +20,10 @@
 ```c
 struct TK = {
     .role       = "CS & Telecommunications student @ DIT|UTH",
-    .core_langs = { "C", "C++" },
-    .now        = "leveling up in web-dev",
-    .os         = "Linux (Ubuntu daily, Arch + Hyprland for the aesthetics)",
-    .obsession  = "math ∑ — and making machines do it for me",
-    .traits     = { "consistent", "on time", "creative", "loves sharing ideas" },
+    .core_langs = { "C", "C++", "Python" },
+    .now        = "Making Projects and Learning Fun",
+    .os         = "Windows,Linux (Ubuntu, Arch)",
+    .obsession  = "math ∑ — Linux - AI",
 };
 ```
 
