@@ -9,7 +9,7 @@
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=Athanasios-Karaferhs&color=ff2a6d&style=for-the-badge&label=NETRUNNERS+CONNECTED" />
+<img src="https://komarev.com/ghpvc/?username=Thanos-Karaferhs&color=ff2a6d&style=for-the-badge&label=NETRUNNERS+CONNECTED" />
 
 </div>
 
@@ -74,10 +74,10 @@ struct TK = {
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.shion.dev/api?username=Athanasios-Karaferhs&show_icons=true&include_all_commits=true&count_private=true&bg_color=0a0f14&title_color=ff2a6d&text_color=00f0ff&icon_color=f9f002&border_color=00f0ff&ring_color=ff2a6d"/>
-<img height="180" src="https://github-readme-stats.shion.dev/api/top-langs/?username=Athanasios-Karaferhs&layout=compact&include_all_commits=true&count_private=true&bg_color=0a0f14&title_color=ff2a6d&text_color=00f0ff&border_color=00f0ff"/>
+<img height="180" src="https://github-readme-stats.shion.dev/api?username=Thanos-Karaferhs&show_icons=true&include_all_commits=true&count_private=true&bg_color=0a0f14&title_color=ff2a6d&text_color=00f0ff&icon_color=f9f002&border_color=00f0ff&ring_color=ff2a6d"/>
+<img height="180" src="https://github-readme-stats.shion.dev/api/top-langs/?username=Thanos-Karaferhs&layout=compact&include_all_commits=true&count_private=true&bg_color=0a0f14&title_color=ff2a6d&text_color=00f0ff&border_color=00f0ff"/>
 
-<img src="https://streak-stats.demolab.com/?user=Athanasios-Karaferhs&background=0A0F14&ring=FF2A6D&fire=F9F002&currStreakNum=00F0FF&sideNums=FF2A6D&currStreakLabel=00F0FF&sideLabels=FF2A6D&dates=8B9DAF&stroke=00F0FF&border=00F0FF"/>
+<img src="https://streak-stats.demolab.com/?user=Thanos-Karaferhs&background=0A0F14&ring=FF2A6D&fire=F9F002&currStreakNum=00F0FF&sideNums=FF2A6D&currStreakLabel=00F0FF&sideLabels=FF2A6D&dates=8B9DAF&stroke=00F0FF&border=00F0FF"/>
 
 
 </div>
@@ -89,9 +89,9 @@ struct TK = {
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Athanasios-Karaferhs/Athanasios-Karaferhs/output/snake-cyberpunk.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Athanasios-Karaferhs/Athanasios-Karaferhs/output/snake-cyberpunk.svg" />
-  <img alt="cyberpunk contribution snake" src="https://raw.githubusercontent.com/Athanasios-Karaferhs/Athanasios-Karaferhs/output/snake-cyberpunk.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Thanos-Karaferhs/Thanos-Karaferhs/output/snake-cyberpunk.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Thanos-Karaferhs/Thanos-Karaferhs/output/snake-cyberpunk.svg" />
+  <img alt="cyberpunk contribution snake" src="https://raw.githubusercontent.com/Thanks-Karaferhs/Thanos-Karaferhs/output/snake-cyberpunk.svg" />
 </picture>
 
 </div>
