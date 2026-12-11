@@ -21,7 +21,7 @@
 struct TK = {
     .role       = "CS & Telecommunications student @ DIT|UTH",
     .core_langs = { "C", "C++", "Python" },
-    .now        = "Making Projects and Learning Fun",
+    .now        = "Making Learning Fun Through Projects",
     .os         = "Windows,Linux (Ubuntu, Arch)",
     .obsession  = "math ∑ — Linux - AI",
 };
